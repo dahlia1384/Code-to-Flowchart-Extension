@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Code Flowchart</title>
+  <link rel="stylesheet" href="viewer.css">
+</head>
+<body>
+  <header>
+    <div class="header-left">
+      <span class="logo">&#9644;</span>
+      <span class="title">Code to Flowchart</span>
+      <span id="lang-badge" class="badge"></span>
+    </div>
+    <div class="header-right">
+      <button id="zoom-out">−</button>
+      <span id="zoom-label">100%</span>
+      <button id="zoom-in">+</button>
+      <button id="zoom-fit">Fit</button>
+      <button id="download-btn">Save SVG</button>
+    </div>
+  </header>
+
+  <div id="canvas-wrap">
+    <div id="canvas">
+      <div id="loading">Generating flowchart…</div>
+      <div id="error" style="display:none"></div>
+      <div id="chart"></div>
+    </div>
+  </div>
+
+  <div id="code-panel">
+    <div class="panel-header">
+      <span>Source Code</span>
+      <button id="toggle-code">Hide</button>
+    </div>
+    <pre id="code-display"></pre>
+  </div>
+
+  <script type="module" src="viewer.js"></script>
+</body>
+</html>

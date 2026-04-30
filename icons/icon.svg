@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <rect width="128" height="128" rx="22" fill="#1a73e8"/>
+  <!-- Start terminal -->
+  <rect x="44" y="10" width="40" height="18" rx="9" fill="#c8e6c9" stroke="#388e3c" stroke-width="2"/>
+  <!-- Arrow down -->
+  <line x1="64" y1="28" x2="64" y2="38" stroke="white" stroke-width="2" marker-end="url(#wah)"/>
+  <!-- Decision diamond -->
+  <polygon points="64,38 82,52 64,66 46,52" fill="#fff9c4" stroke="#f57f17" stroke-width="2"/>
+  <!-- Arrow left (Yes) -->
+  <line x1="46" y1="52" x2="28" y2="52" stroke="white" stroke-width="2"/>
+  <line x1="28" y1="52" x2="28" y2="76" stroke="white" stroke-width="2"/>
+  <!-- Arrow right (No) -->
+  <line x1="82" y1="52" x2="100" y2="52" stroke="white" stroke-width="2"/>
+  <line x1="100" y1="52" x2="100" y2="76" stroke="white" stroke-width="2"/>
+  <!-- Two process boxes -->
+  <rect x="16" y="76" width="26" height="14" rx="3" fill="white" stroke="#555" stroke-width="1.5"/>
+  <rect x="87" y="76" width="26" height="14" rx="3" fill="white" stroke="#555" stroke-width="1.5"/>
+  <!-- Merge lines -->
+  <line x1="28" y1="90" x2="28" y2="100" stroke="white" stroke-width="2"/>
+  <line x1="28" y1="100" x2="64" y2="100" stroke="white" stroke-width="2"/>
+  <line x1="100" y1="90" x2="100" y2="100" stroke="white" stroke-width="2"/>
+  <line x1="100" y1="100" x2="64" y2="100" stroke="white" stroke-width="2"/>
+  <line x1="64" y1="100" x2="64" y2="107" stroke="white" stroke-width="2"/>
+  <!-- End terminal -->
+  <rect x="44" y="107" width="40" height="16" rx="8" fill="#ffcdd2" stroke="#c62828" stroke-width="2"/>
+  <defs>
+    <marker id="wah" markerWidth="6" markerHeight="5" refX="6" refY="2.5" orient="auto">
+      <polygon points="0 0,6 2.5,0 5" fill="white"/>
+    </marker>
+  </defs>
+</svg>

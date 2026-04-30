@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="script-src 'self'; style-src 'self';">
+  <title>Code to Flowchart</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <svg class="logo" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect x="6" y="0.5" width="8" height="4" rx="2" fill="#c8e6c9" stroke="#388e3c" stroke-width="1"/>
+      <line x1="10" y1="4.5" x2="10" y2="7" stroke="white" stroke-width="1.2"/>
+      <polygon points="10,7 14,10 10,13 6,10" fill="#fff9c4" stroke="#f57f17" stroke-width="1"/>
+      <line x1="6" y1="10" x2="3" y2="10" stroke="white" stroke-width="1.2"/>
+      <line x1="3" y1="10" x2="3" y2="14.5" stroke="white" stroke-width="1.2"/>
+      <line x1="14" y1="10" x2="17" y2="10" stroke="white" stroke-width="1.2"/>
+      <line x1="17" y1="10" x2="17" y2="14.5" stroke="white" stroke-width="1.2"/>
+      <rect x="0.5" y="14.5" width="5" height="4" rx="2" fill="white" stroke="#555" stroke-width="1"/>
+      <rect x="14.5" y="14.5" width="5" height="4" rx="2" fill="white" stroke="#555" stroke-width="1"/>
+    </svg>
+    <span>Code to Flowchart</span>
+  </div>
+
+  <p class="hint">Paste code below, or highlight code on any page and click the floating button.</p>
+
+  <div class="lang-row">
+    <label for="lang-select">Language:</label>
+    <select id="lang-select">
+      <option value="auto">Auto-detect</option>
+      <option value="python">Python</option>
+      <option value="java">Java</option>
+      <option value="c">C / C++</option>
+      <option value="pseudocode">Pseudocode</option>
+    </select>
+  </div>
+
+  <textarea id="code-input" placeholder="Paste your code here…" spellcheck="false" aria-label="Code input"></textarea>
+  <p id="empty-warning" class="empty-warning" role="alert" aria-live="polite"></p>
+  <button id="generate-btn" type="button">Generate Flowchart</button>
+
+  <script src="popup.js" defer></script>
+</body>
+</html>

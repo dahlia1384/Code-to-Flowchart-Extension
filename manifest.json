@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Code to Flowchart",
+  "version": "1.0",
+  "description": "Highlight Java, C, Python, or pseudocode on a webpage and generate a simple flowchart.",
+  "permissions": ["contextMenus", "storage", "activeTab"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [{
+    "matches": ["<all_urls>"],
+    "js": ["content.js"],
+    "css": ["content.css"]
+  }],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Code to Flowchart"
+  },
+  "web_accessible_resources": [{
+    "resources": ["viewer.html", "viewer.js", "viewer.css", "src/parser.js", "src/renderer.js", "icons/icon.svg"],
+    "matches": ["<all_urls>"]
+  }]
+}
